@@ -9,3 +9,23 @@ In this page you will find a list of the different feature/effects that the scri
 * temporary malfunction of aviation instruments (radar, hud etc.)
 * mushroom cloud with condensation rings (depending on weather)
 * other visual effects (fireball, shockwave etc.)
+
+## Details
+
+### Yield
+I used data gathered from https://nuclearsecrecy.com/nukemap/ and some Python script to create model function of the destructive effects of a nuclear explosion with varying yields. Those functions are used within the script to calculate parameters for each effect (blastwaves, radioation etc.) for a given yield. The data samples are for a range from 0.1 kT to 100 MT and show only small errors, due the scale of larger explsoions however the practical in-game yields range from 0.1 kT (lower values possible, but expect a lager error) to 50 kT (you may exceed those values depending on your hardware).
+
+### Blastwaves
+The blastwave of the detonation is divided into 3 sections: 20 psi, 5 psi and 1 psi.
+20 psi is absolutely lethal and will destroy every building and unit in its range. The 5 psi blastwave will detroy buildings closer to the center and heavely damage other, there is a 50% survival probability for units. The 1 psi blastwave will do light damage to buidings and injure bbut not kill any units.
+
+### Thermal Radioation
+The thermal radioation effect will injure units who have a clear line of sight of the location of the blast. Due to Bohemia Interactive's Line of Sight script function there may be some unexpected results (mainly that units which should be damaged are not). The thermal radioation consist of 2 different severety levels and only affects units.
+
+### Nuclear Radioation
+The nuclear radioation is realised in a similar way to the thermal one, only with higher damage and the ability to kill a unit if its to close.
+
+### Malfunctioning Aviations
+The script does not yet contain any kind of EMP effects, however I have added a small effects which will disturb the effectiveness of avionics (instruments, hud etc.) for some time. 
+While the mushroom cloud expands instruments on vehicles are destroyed, and thereby rendered unusable. After about 50 seconds the instruments will be rapaired to their state prior to the effect (within 25 seconds or less).
+
