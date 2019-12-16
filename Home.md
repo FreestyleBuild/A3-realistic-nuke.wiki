@@ -1,0 +1,5 @@
+# Welcome to the A3-realistic-nuke wiki!
+
+This a script I created for Arma 3, which simulates a nuclear explosion using different effects and calculating realistic destruction ranges.
+
+You can test the script for yourself in this small mission: https://steamcommunity.com/sharedfiles/filedetails/?id=1935007566
