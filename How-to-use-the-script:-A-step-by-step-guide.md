@@ -1,4 +1,4 @@
-# How to use the script in your missions
+# How to use the script in your missions INCOMPLETE IMAGES WILL BE ADDED SOON
 An illustrated guide on how to include the script in your missions.
 
 ## Step 1
@@ -9,7 +9,7 @@ Copy the freestyleNuke folder into your mission folder. The mission folder is lo
 
 1. is your username
 2. is the name of the mission you created
-3. is where the "freestyleNuke" folder shoudl be
+3. is where the "freestyleNuke" folder should be
 
 ## Step 3
 Create an object and give it a variable name:
