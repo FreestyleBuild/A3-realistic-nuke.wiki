@@ -23,10 +23,10 @@ As soon as the trigger is activated the bomb will detonate.
 
 ## Script parameters and examples:
 ### Parameters:
-- position: the postion on which the explosion occurs, given as array with 3 entries, like the ones returned by the getPos function, if you followed the guide you can replace this with `getPos ObjectName`, where ObjectName is the variable name of the object you created
-- yield: the explosive yield in kilotons, can be any floating point value, however due to lag you should only use values from 0.1 to 50 kT (The demo uses 0.3, 1, 2 and 7 kT)
-- marker: 'true' or 'false', wether markers will be created on the map to show the size of the blast zones (red = 20psi, yellow = 5psi, gray = 1psi), used mainly for debugging
-- damage: 'true' or 'false', wether the damage effects are used, if 'false' no damage is done, only visual effects are created
+- `position`: the postion on which the explosion occurs, given as array with 3 entries, like the ones returned by the getPos function, if you followed the guide you can replace this with `getPos ObjectName`, where ObjectName is the variable name of the object you created
+- `yield`: the explosive yield in kilotons, can be any floating point value, however due to lag you should only use values from 0.1 to 50 kT (The demo uses 0.3, 1, 2 and 7 kT)
+- `marker`: 'true' or 'false', wether markers will be created on the map to show the size of the blast zones (red = 20psi, yellow = 5psi, gray = 1psi), used mainly for debugging
+- `damage`: 'true' or 'false', wether the damage effects are used, if 'false' no damage is done, only visual effects are created
 
 ### Examples:
 - `null = [getPos blast, 5, false, true] execVM "freestyleNuke\iniNuke.sqf";`
