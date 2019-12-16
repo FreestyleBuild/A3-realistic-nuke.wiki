@@ -29,3 +29,8 @@ The nuclear radioation is realised in a similar way to the thermal one, only wit
 The script does not yet contain any kind of EMP effects, however I have added a small effects which will disturb the effectiveness of avionics (instruments, hud etc.) for some time. 
 While the mushroom cloud expands instruments on vehicles are destroyed, and thereby rendered unusable. After about 50 seconds the instruments will be rapaired to their state prior to the effect (within 25 seconds or less).
 
+### Mushroomcloud and Condensation Rings
+After the initial explosion a mushroomcloud will form. Its size is not realistical, but it still scales with the yield, as a realistic mushroom cloud would be out of the vision range at even low yields ( at 10 kT it would be alreday over 5km high). Additionally condensation rings are createdby the nuclear detonation, if there is sufficient hummidity in the area (determined by the fog and rain).
+
+### Fireball, Flash and Shockwave visuals
+The visual effects of the nuke include a fireball and a flash of bright light, which slowly fades, as well as a visible shockwave. Please note that due to lag the shockwave reach you a second or two before you are damaged by the blastwaves.
