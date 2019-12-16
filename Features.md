@@ -25,7 +25,7 @@ The thermal radioation effect will injure units who have a clear line of sight o
 ### Nuclear Radioation
 The nuclear radioation is realised in a similar way to the thermal one, only with higher damage and the ability to kill a unit if its to close.
 
-### Malfunctioning Aviations
+### Malfunctioning Avionics
 The script does not yet contain any kind of EMP effects, however I have added a small effects which will disturb the effectiveness of avionics (instruments, hud etc.) for some time. 
 While the mushroom cloud expands instruments on vehicles are destroyed, and thereby rendered unusable. After about 50 seconds the instruments will be rapaired to their state prior to the effect (within 25 seconds or less).
 
