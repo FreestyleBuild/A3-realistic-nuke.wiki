@@ -1,4 +1,4 @@
-# How to use the script in your missions INCOMPLETE IMAGES WILL BE ADDED SOON
+# How to use the script in your missions
 An illustrated guide on how to include the script in your missions.
 
 ## Step 1
