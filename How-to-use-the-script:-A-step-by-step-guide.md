@@ -3,9 +3,12 @@ An illustrated guide on how to include the script in your missions.
 
 ## Step 1
 Create a new mission in the Editor:
+![](https://i.imgur.com/DsiK4QM.jpg)
 
 ## Step 2
 Copy the freestyleNuke folder into your mission folder. The mission folder is located under your documents in the folder "Arma 3 - Other Profiles\YourUsername\missions\YourMissionName" (or inder "Arma 3\missions\..." if you have not created a other profile):
+
+![](https://i.imgur.com/xbG5oUw.png)
 
 1. is your username
 2. is the name of the mission you created
@@ -13,11 +16,14 @@ Copy the freestyleNuke folder into your mission folder. The mission folder is lo
 
 ## Step 3
 Create an object and give it a variable name:
+![](https://i.imgur.com/EOm2JyV.jpg)
 
 ## Step 4
 Create a trigger and put this command in the "On Activation" field (explanation for the parameters below):
 
 `null = [position, yield, marker, damage] execVM "freestyleNuke\iniNuke.sqf";`
+
+![](https://i.imgur.com/2hiy4zF.jpg)
 
 As soon as the trigger is activated the bomb will detonate.
 
