@@ -7,6 +7,7 @@ In this page you will find a list of the different feature/effects that the scri
 * 20 psi, 5 psi and 1 psi blastwaves (heavy, medium and light damage)
 * thermal and nuclear radioation (only direct effects, no fallout yet)
 * temporary malfunction of aviation instruments (radar, hud etc.)
+* fallout/radioactivity near the blast area
 * mushroom cloud with condensation rings (depending on weather)
 * other visual effects (fireball, shockwave etc.)
 
@@ -28,6 +29,9 @@ The nuclear radioation is realised in a similar way to the thermal one, only wit
 ### Malfunctioning Avionics
 The script does not yet contain any kind of EMP effects, however I have added a small effects which will disturb the effectiveness of avionics (instruments, hud etc.) for some time. 
 While the mushroom cloud expands instruments on vehicles are destroyed, and thereby rendered unusable. After about 50 seconds the instruments will be rapaired to their state prior to the effect (within 25 seconds or less).
+
+### Radiactivity and Fallout
+The explosion creates a cloud of nuclear dust near the bottom periodically dealing damage to units inside it. You can protect yourself using CBRN siuts and breathing masks. Both combined grant full protection, only one grants partial protection.
 
 ### Mushroomcloud and Condensation Rings
 After the initial explosion a mushroomcloud will form. Its size is not realistical, but it still scales with the yield, as a realistic mushroom cloud would be out of the vision range at even low yields ( at 10 kT it would be alreday over 5km high). Additionally condensation rings are createdby the nuclear detonation, if there is sufficient hummidity in the area (determined by the fog and rain).
