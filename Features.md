@@ -10,6 +10,7 @@ In this page you will find a list of the different feature/effects that the scri
 * fallout/radioactivity near the blast area
 * mushroom cloud with condensation rings (depending on weather)
 * other visual effects (fireball, shockwave etc.)
+* fires inside the blast area
 
 ## Details
 
@@ -38,3 +39,6 @@ After the initial explosion a mushroomcloud will form. Its size is not realistic
 
 ### Fireball, Flash and Shockwave visuals
 The visual effects of the nuke include a fireball and a flash of bright light, which slowly fades, as well as a visible shockwave. Please note that due to lag the shockwave reach you a second or two before you are damaged by the blastwaves.
+
+### Fires
+After the detonation some buildings inside the 5 psi blastwave area are set on fire. Fires burn for about 5 minutes and deal damage to the burning buildings and unots who come to close.
