@@ -1,6 +1,9 @@
 # How to use the script in your missions
 An illustrated guide on how to include the script in your missions.
 
+## Changes as of version 0.3.0
+The scripts now consists of 2 different folders, freestyleNuke and freestyleSimpleFire. Although not shown on the picture in Step 2, the folder freestyleSimpleFire has to be placed in the same directory as freestyleNuke, it shoudl appear right next to it. 
+
 ## Step 1
 Create a new mission in the Editor:
 ![](https://i.imgur.com/DsiK4QM.jpg)
