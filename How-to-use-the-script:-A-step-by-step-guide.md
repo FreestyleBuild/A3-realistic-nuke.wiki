@@ -15,7 +15,7 @@ Copy the freestyleNuke folder into your mission folder. The mission folder is lo
 
 1. is your username
 2. is the name of the mission you created
-3. is where the "freestyleNuke" folder should be
+3. is where the "freestyleNuke" folder should be, since version 0.3.0 "freestyleSimpleFire" should also be there
 
 ## Step 3
 Create an object and give it a variable name:
