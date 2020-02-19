@@ -11,6 +11,7 @@ In this page you will find a list of the different feature/effects that the scri
 * mushroom cloud with condensation rings (depending on weather)
 * other visual effects (fireball, shockwave etc.)
 * fires inside the blast area
+* crater generation 
 
 ## Details
 
@@ -42,3 +43,6 @@ The visual effects of the nuke include a fireball and a flash of bright light, w
 
 ### Fires
 After the detonation some buildings inside the 5 psi blastwave area are set on fire. Fires burn for about 5 minutes and deal damage to the burning buildings and unots who come to close.
+
+### Crater
+At the center of the explosion a crater is generated. Depending on its size it consists of either s single objects or multiple stone aranged in a circle. Inside the crater is fitted with decals and some debris. Buildings inside the crater a fully hidden.
