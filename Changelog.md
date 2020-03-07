@@ -1,5 +1,20 @@
 # Changlelog
 
+
+## Version 0.4.1:
+
+Bug fixes to damage and sound effects.
+
+### Changed/Fixed:
+
+- airblast20psi.sqf
+	- does no longer hide objects which are invulnerable
+	- now properly affects all buildings
+
+- fireFX.sqf
+	- sound randomization added/fixed
+
+
 ## Version 0.4.0 Craters:
 
 The Explosion now creates a crater.
