@@ -38,6 +38,7 @@ The explosion creates a cloud of nuclear dust near the bottom periodically deali
 
 ### Mushroomcloud and Condensation Rings
 After the initial explosion a mushroomcloud will form. Its size is not realistical, but it still scales with the yield, as a realistic mushroom cloud would be out of the vision range at even low yields ( at 10 kT it would be alreday over 5km high). Additionally condensation rings are createdby the nuclear detonation, if there is sufficient hummidity in the area (determined by the fog and rain).
+Since Version 0.5.0 there are special low-yield effects for explsions below 2.5 kT, those won't create condensation rings at all and have a more messy smoke pillar instead of a mushroom cloud.
 
 ### Fireball, Flash and Shockwave visuals
 The visual effects of the nuke include a fireball and a flash of bright light, which slowly fades, as well as a visible shockwave. Please note that due to lag the shockwave reach you a second or two before you are damaged by the blastwaves.
