@@ -3,6 +3,7 @@ An illustrated guide on how to include the script in your missions.
 
 ## Changes as of version 0.5.0
 Due to the introduction of the Air Mode iniNuke.sqf now has a fifth parameter, which is optional. Calling the script like in previous versions still works, however you can now also use 
+
 `null = [position, yield, marker, damage, airMode] execVM "freestyleNuke\iniNuke.sqf";`
 
 where airMode can be:
@@ -35,7 +36,9 @@ Create an object and give it a variable name:
 Create a trigger and put this command in the "On Activation" field (explanation for the parameters below):
 
 `null = [position, yield, marker, damage] execVM "freestyleNuke\iniNuke.sqf";`
+
 alternative since version 0.5.0:
+
 `null = [position, yield, marker, damage, airMode] execVM "freestyleNuke\iniNuke.sqf";`
 
 ![](https://i.imgur.com/2hiy4zF.jpg)
