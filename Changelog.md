@@ -17,7 +17,7 @@ This mode DOES NOT calculate the effects of an air burst (I have no real idea on
 During testing of for this update I verified the calculations made for the damage effects. Should you experience with those effects at large yields it is most likely due to Arma needing quite some time proccess the damage.
 
 Thanks to everyone who gave feedback on the script or the mod! You really help me improve my script!
-Special thanks to Steam user @Pancake, for his suggestions regarding the mushroomcloud effects, and @V. Berlioz for thoroughly testing the scipt and reporting his results!
+Special thanks to Steam user @Pancake, for his suggestions regarding the mushroomcloud effects, and @V. Berlioz for thoroughly testing the script and reporting his results!
 
 
 ### Changed/Fixed:
