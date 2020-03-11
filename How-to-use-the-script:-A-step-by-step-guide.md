@@ -2,8 +2,9 @@
 An illustrated guide on how to include the script in your missions.
 
 ## Changes as of version 0.5.0
-Due to the introduction of the Air Mode iniNuke.sqf now has a fifth parameter, which is optional. Calling the script like in previous versions still works, however you can now also use
+Due to the introduction of the Air Mode iniNuke.sqf now has a fifth parameter, which is optional. Calling the script like in previous versions still works, however you can now also use 
 `null = [position, yield, marker, damage, airMode] execVM "freestyleNuke\iniNuke.sqf";`
+
 where airMode can be:
 - 0, to force normal explosion mode
 - 1, to force Air Mode
