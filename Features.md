@@ -27,14 +27,14 @@ The blastwave of the detonation is divided into 3 sections: 20 psi, 5 psi and 1 
 The thermal radioation effect will injure units who have a clear line of sight of the location of the blast. Due to Bohemia Interactive's Line of Sight script function there may be some unexpected results (mainly that units which should be damaged are not). The thermal radioation consist of 2 different severety levels and only affects units.
 
 ### Nuclear Radioation
-The nuclear radioation is realised in a similar way to the thermal one, only with higher damage and the ability to kill a unit if its to close.
+The nuclear radioation is implemented in a similar way to the thermal one, only with higher damage and the ability to kill a unit if its to close.
 
 ### Malfunctioning Avionics
-The script does not yet contain any kind of EMP effects, however I have added a small effects which will disturb the effectiveness of avionics (instruments, hud etc.) for some time. 
+The script does not yet contain any kind of EMP effects, however I have added a small effect which will disturb the effectiveness of avionics (instruments, hud etc.) for some time. 
 While the mushroom cloud expands instruments on vehicles are destroyed, and thereby rendered unusable. After about 50 seconds the instruments will be rapaired to their state prior to the effect (within 25 seconds or less).
 
 ### Radiactivity and Fallout
-The explosion creates a cloud of nuclear dust near the bottom periodically dealing damage to units inside it. You can protect yourself using CBRN siuts and breathing masks. Both combined grant full protection, only one grants partial protection.
+The explosion creates a cloud of nuclear dust near the bottom periodically dealing damage to units inside it. You can protect yourself using CBRN siuts and breathing masks. Both combined grant full protection, only one grants partial protection. Using the Contact DLC chemical detector will allow you to see a threat level corrospondenting to the remaining time of the contamination. 10.0 means fallout has just begun, 0.0 is reached once the effect depletes completely.
 
 ### Mushroomcloud and Condensation Rings
 After the initial explosion a mushroomcloud will form. Its size is not realistical, but it still scales with the yield, as a realistic mushroom cloud would be out of the vision range at even low yields ( at 10 kT it would be alreday over 5km high). Additionally condensation rings are createdby the nuclear detonation, if there is sufficient hummidity in the area (determined by the fog and rain).
