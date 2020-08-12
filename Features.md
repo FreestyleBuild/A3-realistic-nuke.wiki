@@ -13,6 +13,7 @@ In this page you will find a list of the different feature/effects that the scri
 * fires inside the blast area
 * crater generation 
 * air mode (experimental)
+* ACE Medical Compatability
 
 ## Details
 
@@ -54,3 +55,6 @@ Controlled via optional 5. parameter when calling iniNuke.sqf, which can be eith
 When Air Mode is activated visual effects are changed to immitate a nuclear high-altitude explosion by not creating a mushroomcloud, earthquake nor a crater nor fallout, but still a flash of light, condensations rings and some smoke effects.
 This mode DOES NOT calculate the effects of an air burst (I have no real idea on how to do this at the moment), it's meant to fix problems with the nuke's effects at high altitudes, to enable, for example, the creation of nuclear air-to-air missiles.
 This mode is still quite experimental and may change drastically in the future!
+
+### ACE Medical Compatability
+As of version 0.7.0 the script automaticly detects if the ACE Medical Mod is loaded and applies all damaging effects using the according ACE Medical Functions. This ensures compatility with ACE Medical and its features.
