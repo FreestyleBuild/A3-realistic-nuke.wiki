@@ -4,7 +4,7 @@
 
 Ace Medical Compatability and small CRBN change.
 
-All damage effects are now compatible with Ace Medical, the script detects automaticaly if Ace Medical is loaded and applies damage accordingly. Additionally all Uniform and Goggles with CRBN in their classnames act as CRBN suits.
+All damage effects are now compatible with Ace Medical, the script detects automatically if Ace Medical is loaded and applies damage accordingly. Additionally all Uniform and Goggles with CRBN in their classnames act as CRBN suits.
 
 ### New:
 
