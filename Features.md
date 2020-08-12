@@ -57,4 +57,4 @@ This mode DOES NOT calculate the effects of an air burst (I have no real idea on
 This mode is still quite experimental and may change drastically in the future!
 
 ### ACE Medical Compatability
-As of version 0.7.0 the script automaticly detects if the ACE Medical Mod is loaded and applies all damaging effects using the according ACE Medical Functions. This ensures compatility with ACE Medical and its features.
+As of version 0.7.0 the script automatically detects if the ACE Medical Mod is loaded and applies all damaging effects using the according ACE Medical Functions. This ensures compatility with ACE Medical and its features.
